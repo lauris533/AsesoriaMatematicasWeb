@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .contenedor {
+            background-color: #2e7d32;
+            padding: 30px;
+            border-radius: 10px;
+            width: 350px;
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-size: 16px;
+            float: left;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #a5d6a7;
+            color: #1b5e20;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #81c784;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    <h2>Registro de Usuario</h2>
+
+    <form action="RegistroServlet" method="post">
+
+        <label>Nombre</label>
+        <input type="text" name="nombre" required>
+
+        <label>Correo</label>
+        <input type="email" name="correo" required>
+
+        <label>Rol</label>
+        <select name="rol">
+            <option value="Estudiante">Estudiante</option>
+            <option value="Tutor">Tutor</option>
+        </select>
+
+        <button type="submit">Registrar</button>
+
+    </form>
+</div>
+
+</body>
+</html>
